@@ -1,0 +1,20 @@
+#include "lib.h"
+
+int main(int argc, char **argv)
+{
+    int total_prisoners;
+
+    if (argc < 2)
+        print_error();
+    
+    if (argc >= 2)
+    {
+        total_prisoners = parse(argv[1]);
+        
+        ft_putstr("Total de prisioneiros: ");
+        ft_putstr(argv[1]);
+        ft_putstr("\n");
+        
+        printf("int: %d\n", total_prisoners);
+    }
+}
