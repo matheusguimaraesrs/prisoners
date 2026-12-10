@@ -17,7 +17,9 @@ typedef struct s_prisoner
     int i;
     hatColor hat_color;
     hatColor response;
+    hatColor previous_spoken_color;
     bool alive;
+    bool heard_gunshot;
     struct s_prisoner *next;
 } t_prisoner;
 
