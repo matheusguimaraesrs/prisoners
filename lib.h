@@ -12,14 +12,14 @@ typedef enum
     BLUE
 } hatColor;
 
-typedef struct
+typedef struct s_prisoner
 {
     int i;
     hatColor hat_color;
     hatColor response;
     bool alive;
-    struct prisoner *next;
-} prisoner;
+    struct s_prisoner *next;
+} t_prisoner;
 
 //Parse
 void print_error();
@@ -29,5 +29,8 @@ bool isnum(char *str);
 //Libft
 void ft_putstr(char *str);
 int ft_atoi(char *str);
+
+//Prison
+void line_prisoners(int total);
 
 #endif

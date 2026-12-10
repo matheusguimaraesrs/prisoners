@@ -11,7 +11,9 @@ PARSE = parse/isnum.c \
 LIBFT = libft/ft_putstr.c \
 		libft/ft_atoi.c \
 
-SRCS = $(MAIN) $(PARSE) $(LIBFT)
+PRISON = prison/line_prisoners.c \
+
+SRCS = $(MAIN) $(PARSE) $(LIBFT) $(PRISON)
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
@@ -20,7 +22,7 @@ $(NAME): $(OBJS)
 	$(CC) $(CFLAGS) $(OBJS) -o $@
 	@echo "prisoners compiled ✅"
 
-.o: .c
+%.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean: 

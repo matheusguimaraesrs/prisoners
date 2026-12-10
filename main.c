@@ -3,7 +3,7 @@
 int main(int argc, char **argv)
 {
     int total_prisoners;
-
+    
     if (argc < 2)
         print_error();
     
@@ -16,5 +16,6 @@ int main(int argc, char **argv)
         ft_putstr("\n");
         
         printf("int: %d\n", total_prisoners);
+        line_prisoners(total_prisoners);
     }
 }
