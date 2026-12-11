@@ -5,11 +5,14 @@
 # include <stdlib.h>
 # include <stdio.h>
 # include <stdbool.h>
+# include <time.h>
 
 typedef enum 
 {
+    NONE = -1,
     RED,
-    BLUE
+    BLUE,
+    N_COLORS
 } hatColor;
 
 typedef struct s_prisoner
@@ -17,7 +20,7 @@ typedef struct s_prisoner
     int i;
     hatColor hat_color;
     hatColor response;
-    hatColor previous_spoken_color;
+    hatColor previous_spoken;
     bool alive;
     bool heard_gunshot;
     struct s_prisoner *next;
@@ -34,5 +37,7 @@ int ft_atoi(char *str);
 
 //Prison
 void line_prisoners(int total);
+t_prisoner *new_prisoner(int index);
+void delete_prisoners(t_prisoner **prisoners);
 
 #endif

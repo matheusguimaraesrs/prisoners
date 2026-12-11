@@ -2,6 +2,7 @@
 
 int main(int argc, char **argv)
 {
+    srand((unsigned) time(NULL));
     int total_prisoners;
     
     if (argc < 2)

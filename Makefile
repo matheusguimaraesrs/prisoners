@@ -4,14 +4,16 @@ NAME = prisoners
 
 MAIN = main.c
 
-PARSE = parse/isnum.c \
-		parse/parse.c \
-		parse/print_error.c \
+PARSE = 	parse/isnum.c \
+			parse/parse.c \
+			parse/print_error.c \
 
-LIBFT = libft/ft_putstr.c \
-		libft/ft_atoi.c \
+LIBFT = 	libft/ft_putstr.c \
+			libft/ft_atoi.c \
 
-PRISON = prison/line_prisoners.c \
+PRISON = 	prison/line_prisoners.c \
+			prison/treatments/new_prisoner.c \
+			prison/treatments/delete_prisoner.c \
 
 SRCS = $(MAIN) $(PARSE) $(LIBFT) $(PRISON)
 OBJS = $(SRCS:.c=.o)
