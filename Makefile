@@ -13,7 +13,7 @@ LIBFT = 	libft/ft_putstr.c \
 
 PRISON = 	prison/line_prisoners.c \
 			prison/treatments/new_prisoner.c \
-			prison/treatments/delete_prisoner.c \
+			prison/treatments/delete_prisoners.c \
 
 SRCS = $(MAIN) $(PARSE) $(LIBFT) $(PRISON)
 OBJS = $(SRCS:.c=.o)
