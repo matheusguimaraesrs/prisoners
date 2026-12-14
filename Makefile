@@ -7,6 +7,7 @@ MAIN = main.c
 PARSE = 	parse/isnum.c \
 			parse/parse.c \
 			parse/print_error.c \
+			parse/is_zero_or_null.c \
 
 LIBFT = 	libft/ft_putstr.c \
 			libft/ft_atoi.c \

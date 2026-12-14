@@ -1,3 +1,4 @@
 /prisoners
 *.o
 .vscode
+.docs

@@ -23,7 +23,10 @@ static void create_line(t_prisoner **prisoners, int total)
     {
         new = new_prisoner(i);
         if (!new)
-            return ;
+        {
+            delete_prisoners(prisoners);
+            print_error("memória (malloc)");
+        }
         if (*prisoners == NULL)
             *prisoners = new;
         else
@@ -41,7 +44,6 @@ void line_prisoners(int total)
     create_line(&prisoners, total);
 
     //teste
-    prisoners = prisoners->next;
-    printf("prisioneiro %d é vivo? %s\n", prisoners->i, prisoners->alive ? "true" : "false");
+    printf("prisioneiro %d é vivo? %s, chapéu %d\n", prisoners->i+1, prisoners->alive ? "true" : "false", prisoners->hat_color);
     delete_prisoners(&prisoners);
 }

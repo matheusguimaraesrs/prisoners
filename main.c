@@ -5,9 +5,6 @@ int main(int argc, char **argv)
     srand((unsigned) time(NULL));
     int total_prisoners;
     
-    if (argc < 2)
-        print_error();
-    
     if (argc >= 2)
     {
         total_prisoners = parse(argv[1]);
@@ -19,4 +16,8 @@ int main(int argc, char **argv)
         printf("int: %d\n", total_prisoners);
         line_prisoners(total_prisoners);
     }
+    else
+        print_error("sem argumento");
+    
+    return 0;
 }

@@ -27,9 +27,10 @@ typedef struct s_prisoner
 } t_prisoner;
 
 //Parse
-void print_error();
+void print_error(char *str);
 int parse(char *str);
 bool isnum(char *str);
+bool is_zero_or_null(char *str);
 
 //Libft
 void ft_putstr(char *str);
