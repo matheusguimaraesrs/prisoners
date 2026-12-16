@@ -42,7 +42,7 @@ void line_prisoners(int total)
 {
     t_prisoner *prisoners = NULL;
     create_line(&prisoners, total);
-    //t_prisoner *head = prisoners;
+    t_prisoner *head = prisoners;
 
     if (total == 2)
     {
@@ -94,5 +94,5 @@ void line_prisoners(int total)
     //     }
     // }
     
-    delete_prisoners(&prisoners);
+    delete_prisoners(&head);
 }
