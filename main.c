@@ -13,7 +13,6 @@ int main(int argc, char **argv)
         ft_putstr(argv[1]);
         ft_putstr("\n");
         
-        printf("int: %d\n", total_prisoners);
         line_prisoners(total_prisoners);
     }
     else

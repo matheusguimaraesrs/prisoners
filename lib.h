@@ -38,6 +38,7 @@ int ft_atoi(char *str);
 
 //Prison
 void line_prisoners(int total);
+hatColor rand_color();
 t_prisoner *new_prisoner(int index);
 void delete_prisoners(t_prisoner **prisoners);
 

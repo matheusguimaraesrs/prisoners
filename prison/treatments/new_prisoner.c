@@ -1,6 +1,6 @@
 #include "../../lib.h"
 
-static hatColor rand_color()
+hatColor rand_color()
 {
     return (hatColor)(rand() % N_COLORS);
 }
